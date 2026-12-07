@@ -27,8 +27,8 @@ A pipeline with explicit stages and gates, a deploy strategy with a tested rollb
 | File | Use it for |
 |---|---|
 | `references/ci-cd-pipeline.md` | Stages, caching, sharding, promotion, rollback |
-| `references/containers-and-kubernetes.md` | Images, probes, resources, scaling, manifests |
-| `references/incident-and-oncall.md` | Alerts, runbooks, escalation, postmortems |
+| `references/containers-and-kubernetes.md` | Image supply chain, probes, requests and limits, shutdown order, autoscaling, debugging loop |
+| `references/incident-and-oncall.md` | SLO arithmetic, burn-rate alerts, severity tests, roles, comms, runbooks, postmortems, on-call health |
 
 ## Limits
 

@@ -27,6 +27,18 @@ The job is a boring deploy and a fast, honest recovery. Everything here serves t
 6. **Run it like an on-call team** (`references/incident-and-oncall.md`): SLOs, error budgets, alerts that mean something, incident roles, blameless reviews.
 7. **Practise the failure.** Run a rollback in staging, kill a pod, exhaust a connection pool. An untested runbook is a guess.
 
+## Wrong defaults, and when they are right
+
+| Default | Why it is wrong | When it is right |
+|---|---|---|
+| Rebuild the image per environment | The tested artifact is not the deployed one | Never for the same commit |
+| `latest` tag in production | You cannot say what is running | Never in production |
+| Migrate and deploy in one step | The old binary cannot run against the new schema | The migration is additive and the old code ignores it |
+| Alert on CPU and memory | Users feel latency and errors, not CPU | Capacity planning dashboards, not pages |
+| Long-lived CI secrets readable by every job | A fork PR or a compromised action reads them | A scoped, short-lived token minted per job |
+| Rollback by restoring a backup | Slow, lossy, and it loses the writes since the backup | Data corruption with no other recovery |
+| A runbook nobody has executed | It is a guess with formatting | Never; practise it in staging first |
+
 ## Deploy strategies
 
 | Strategy | How | Use when | Cost |
@@ -46,19 +58,7 @@ The schema is the hard part. The migration sequence itself is owned by the `back
 - **Secrets** live in a secret manager and reach the process at runtime. Never in the image, the repo, or a build log.
 - **Config** is environment-specific and versioned; code is not.
 
-## Wrong defaults, and when they are right
-
-| Default | Why it is wrong | When it is right |
-|---|---|---|
-| Rebuild the image per environment | The tested artifact is not the deployed one | Never for the same commit |
-| `latest` tag in production | You cannot say what is running | Never in production |
-| Migrate and deploy in one step | The old binary cannot run against the new schema | The migration is additive and the old code ignores it |
-| Alert on CPU and memory | Users feel latency and errors, not CPU | Capacity planning dashboards, not pages |
-| Long-lived CI secrets readable by every job | A fork PR or a compromised action reads them | A scoped, short-lived token minted per job |
-| Rollback by restoring a backup | Slow, lossy, and it loses the writes since the backup | Data corruption with no other recovery |
-| A runbook nobody has executed | It is a guess with formatting | Never; practise it in staging first |
-
-## Anti-patterns to flag## Anti-patterns to flag
+## Anti-patterns to flag
 
 - Tests that only run after merge, or a deploy that skips them with a flag nobody audits.
 - `latest` tags in production, or an image built separately for each environment.
