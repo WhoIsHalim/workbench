@@ -37,7 +37,7 @@ Scope: protect systems you own or are explicitly authorized to assess. Do not as
 | Deny-list of bad inputs | Always incomplete | A second layer behind an allowlist |
 | "We are too small to be a target" | Automated scanning does not check size | Never |
 
-## Prioritization## Prioritization
+## Prioritization
 
 Rank findings by exploitability times impact times exposure. A reachable, unauthenticated flaw on sensitive data beats a theoretical flaw behind admin login. Use CVSS for communication, add EPSS and CISA KEV to decide what to fix first.
 

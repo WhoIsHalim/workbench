@@ -27,8 +27,8 @@ A threat list with the control for each and the residual risk you accept, concre
 
 | File | Use it for |
 |---|---|
-| `references/owasp-top10-2025-playbook.md` | The current category list and the check per category |
-| `references/secure-coding.md` | Patterns that prevent the common classes, by language |
+| `references/owasp-top10-2025-playbook.md` | The current category list, the check per category, and where the list misleads |
+| `references/secure-coding.md` | The pattern that replaces each common default, with code, plus a review checklist |
 | `references/incident-response-and-ai-security.md` | Response sequence, and prompt injection against agents |
 
 ## Limits
