@@ -24,6 +24,17 @@ Use this skill to make decisions, not to restate basics. Start with the brief, p
 4. **Build** with the references below. Real content, not lorem ipsum.
 5. **Verify:** render at 360, 768, 1280 px, light and dark, keyboard only, throttled network. Check against accessibility, performance, and SEO references. Fix and look again.
 
+## Wrong defaults, and when they are right
+
+| Default | Why it is wrong | When it is right |
+|---|---|---|
+| Reach for a component library first | Ships someone else's look and a dependency you now maintain | A large team with an existing design language to match |
+| Animate everything on entry | Motion becomes noise, and the page feels slower than it is | One focal transition that explains a change of state |
+| Custom display font everywhere | Costs bytes and layout shift for text nobody reads in that face | The typeface is the brand, subset, preloaded, `font-display: swap` |
+| Hamburger menu on desktop | Hides navigation behind a click for no gain | Rarely used secondary navigation on a narrow layout |
+| A modal for every form | Interrupts, traps focus badly, and breaks the back button | A short, interruptive task with a clear cancel |
+| Dark mode by inverting colours | Produces muddy contrast and glowing shadows | Never; define tokens per theme and check contrast in both |
+
 ## Where to go for each decision
 
 | Question | Reference |
@@ -45,7 +56,7 @@ Use this skill to make decisions, not to restate basics. Start with the brief, p
 - Ship the HTML that search engines and users need on first response.
 - Write interface copy for the user's goal: verbs on buttons, errors that say how to fix.
 
-## Signs of generic output (revise if you see them)
+## Signs of generic output
 
 - Identical rounded cards for every section, soft grey shadows, gradient washes as decoration.
 - One accented word in every headline, an uppercase eyebrow above every heading.
