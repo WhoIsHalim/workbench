@@ -70,6 +70,37 @@ Task: deliver one edit to three placements
 
 Baseline: 7 of 7 checks fire. With the skill: 0 of 7.
 
+## case-05-code-review
+
+Task: review a 40-line diff that adds invoice routes
+
+| check | what it catches | baseline | with-skill |
+|---|---|---|---|
+| `vague-comment` | a comment the author has to interpret | defect | pass |
+| `no-severity-labels` | no blocker/suggestion/nit labels | defect | pass |
+| `misses-authorization` | the missing object-level authorization goes unnoticed | defect | pass |
+| `approves-without-scope` | approves without saying what was and was not reviewed | defect | pass |
+| `no-concrete-fix` | no comment says how to fix it | defect | pass |
+| `misses-missing-timeout` | the external call with no timeout goes unnoticed | defect | pass |
+| `no-line-reference` | comments do not point at a line | defect | pass |
+
+Baseline: 7 of 7 checks fire. With the skill: 0 of 7.
+
+## case-06-content-script
+
+Task: a 30-second script about why support response time dropped
+
+| check | what it catches | baseline | with-skill |
+|---|---|---|---|
+| `unsourced-number` | a figure with no source behind it | defect | pass |
+| `overpromising-hook` | a hook the piece cannot pay off | defect | pass |
+| `no-beat-timing` | no timing, so the piece has no shape | defect | pass |
+| `no-single-idea` | a claim of improvement with no mechanism shown | defect | pass |
+| `no-call-to-action` | no close and no ask | pass | pass |
+| `no-specifics` | no number anywhere the viewer can hold on to | pass | pass |
+
+Baseline: 4 of 6 checks fire. With the skill: 0 of 6.
+
 ## Rerun
 
 ```bash
