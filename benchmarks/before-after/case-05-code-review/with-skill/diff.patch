@@ -1,0 +1,35 @@
+diff --git a/app/api/invoices.py b/app/api/invoices.py
+index 1a2b3c4..5d6e7f8 100644
+--- a/app/api/invoices.py
++++ b/app/api/invoices.py
+@@ -1,6 +1,7 @@
+ import httpx
+ from fastapi import APIRouter, Depends, Request
++from app.auth import current_user
+ 
+ router = APIRouter()
+ 
+@@ -12,6 +13,24 @@ def list_invoices(request: Request):
+     return store.list(request.state.tenant_id)
+ 
+ 
++@router.get("/invoices/{invoice_id}")
++def get_invoice(invoice_id: str, request: Request):
++    invoice = store.get(invoice_id)
++    if invoice is None:
++        raise HTTPException(404)
++    return invoice
++
++
++@router.post("/invoices/{invoice_id}/remind")
++async def remind(invoice_id: str, request: Request):
++    invoice = store.get(invoice_id)
++    payload = {"invoice": invoice["id"], "amount": invoice["amount_cents"]}
++    async with httpx.AsyncClient() as client:
++        await client.post("https://mailer.internal/send", json=payload)
++    return {"sent": True}
++
++
+ @router.get("/invoices/{invoice_id}/pdf")
+ def invoice_pdf(invoice_id: str):
+     return store.render_pdf(invoice_id)
