@@ -25,6 +25,17 @@ Editing is rhythm and clarity. Everything else, codec, LUT, transition, is in se
 5. **Export per platform** from one master, not from a re-edited timeline per platform.
 6. **Watch it once on a phone, with the sound off, at arm's length.** That is how most of the audience meets it.
 
+## Wrong defaults, and when they are right
+
+| Default | Why it is wrong | When it is right |
+|---|---|---|
+| Add music to fix the energy | Covers a pacing problem the cut should solve | The beat is silent by design and the silence is the point |
+| Export one file for every placement | Letterboxes the vertical and scales the captions wrong | A single placement, with loudness chosen for it |
+| Thin light captions over footage | Unreadable at phone size on a bright frame | Never for burned-in captions |
+| Stretch a short script to hit a length | Pauses and slow motion read as padding | The platform's minimum is a hard requirement, and you add content, not silence |
+| Pick the thumbnail after the edit | The first frame has to match the promise | The platform supports a separate cover, checked at thumbnail size |
+| Mix on headphones and ship | Phone speakers roll off the low end, so the mix reads muddy | Headphones are a reference, not the target |
+
 ## Rules that survive every style
 
 - **The first frame is the thumbnail and the hook at once.** No logos, no "in this video", no slow fade in. Writing the hook is `content-creation`'s job; cutting to it is this skill's.
@@ -62,6 +73,11 @@ Check each platform's current upload guidance before delivery: maximum length, f
 - Captions are accurate, in the right dialect or language, and readable at phone size.
 - Safe areas checked on the actual platform preview, not in the editor.
 - Master project saved with media consolidated, and every export named with platform, aspect and date.
+
+## References
+
+- `references/short-form-edit.md`: beat sheet, cut rhythm, hook timing, caption typography, per-platform deliverables, the review pass for short video.
+- `references/long-form-and-delivery.md`: long-form structure and chapter seams, reading a retention graph, interview and multicam cutting, loudness targets with numbers, colour, the export ladder, and the three-way review before delivery.
 
 ## Scripts
 

@@ -28,6 +28,7 @@ An assembly with cuts on beats, audio normalised to a broadcast-ish target, capt
 | File | Use it for |
 |---|---|
 | `references/short-form-edit.md` | Structure, pacing, cut rhythm, captions, audio, export |
+| `references/long-form-and-delivery.md` | Long-form structure, retention graphs, loudness targets, colour, export ladder, review pass |
 
 ## Limits
 
