@@ -24,6 +24,17 @@ The goal is better code health over time while keeping authors moving. Approve c
 4. **Comment:** specific, labeled, with reasoning and a concrete path forward.
 5. **Verdict:** approve, approve with minor comments, or request changes, with a summary of what you checked and what you did not run.
 
+## Wrong defaults, and when they are right
+
+| Default | Why it is wrong | When it is right |
+|---|---|---|
+| Approve small diffs quickly | Small diffs are where permission changes hide | The change is trivial and reversible, with a test |
+| Ask for tests on every change | Trains authors to write tests for the reviewer | The change alters behaviour |
+| Block on style | The style guide decides, and you are not the guide | The guide says so, or the style hides a bug |
+| Review only the diff | Misses the caller that breaks and the invariant that moved | A pure rename with no callers |
+| One reviewer is enough | Auth, payments and migrations need a second pair of eyes | Documentation and copy changes |
+| Comment on every nit in one pass | Buries the blocker under ten preferences | The nits are the only findings, and they are labelled |
+
 ## Comment format
 
 `[blocker | suggestion | nit | question | praise]` file:line, what is wrong, why it matters, how to fix or what to ask.
