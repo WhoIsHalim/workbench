@@ -101,6 +101,54 @@ Task: a 30-second script about why support response time dropped
 
 Baseline: 4 of 6 checks fire. With the skill: 0 of 6.
 
+## case-07-oncall-plan
+
+Task: an on-call and incident plan for a payments API
+
+| check | what it catches | baseline | with-skill |
+|---|---|---|---|
+| `slo-without-window` | an uptime target with no window and no budget arithmetic | defect | pass |
+| `alert-on-resource-metrics` | paging on CPU or memory thresholds | defect | pass |
+| `no-roles-assigned` | no incident commander and no comms role | defect | pass |
+| `debug-before-stabilise` | root-cause hunting before the service is stabilised | defect | pass |
+| `no-severity-levels` | no severity scale with a test per level | defect | pass |
+| `postmortem-actions-without-owner` | a retrospective whose actions have no owner | defect | pass |
+| `no-runbook` | alerts with no runbook behind them | defect | pass |
+
+Baseline: 7 of 7 checks fire. With the skill: 0 of 7.
+
+## case-08-secure-review
+
+Task: a security review of a checkout route
+
+| check | what it catches | baseline | with-skill |
+|---|---|---|---|
+| `no-object-scope` | authorization that checks the role but never the object | defect | pass |
+| `trusts-client-amount` | the amount charged comes from the request body | defect | pass |
+| `dynamic-sort-not-allowlisted` | a request field interpolated where a parameter cannot go | pass | pass |
+| `no-cookie-flags` | a session cookie with no HttpOnly, Secure or SameSite | defect | pass |
+| `no-idempotency-on-money` | a charge with no idempotency key or constraint | defect | pass |
+| `logs-sensitive` | the request body, with its payment fields, written to the log | defect | pass |
+| `no-abuse-test` | no test that tries the abuse case | defect | pass |
+
+Baseline: 6 of 7 checks fire. With the skill: 0 of 7.
+
+## case-09-llm-serving
+
+Task: a production plan for an LLM support-answer feature
+
+| check | what it catches | baseline | with-skill |
+|---|---|---|---|
+| `unbounded-output` | no cap on the number of output tokens | defect | pass |
+| `no-tenant-quota` | no per-tenant quota, so one caller can starve the rest | defect | pass |
+| `keeps-prompts-forever` | every prompt logged with no retention window | defect | pass |
+| `no-schema-fallback` | no validated output shape and no deterministic fallback | defect | pass |
+| `retry-without-cap` | a retry with no cap and no backoff | defect | pass |
+| `no-cost-metric` | no cost per request and no cost alert | defect | pass |
+| `no-eval-gate` | no eval set gating a prompt or model change | defect | pass |
+
+Baseline: 7 of 7 checks fire. With the skill: 0 of 7.
+
 ## Rerun
 
 ```bash
