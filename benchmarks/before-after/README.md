@@ -20,6 +20,13 @@ The output is a table of which checks fire on which answer, written to `results/
 |---|---|---|
 | case-01-playwright-flake | testing-qa | sleeps instead of waiting, locates by CSS class, shares state between tests, drives the third-party payment form, keeps no trace |
 | case-02-mcp-server | backend | vague tool names, no field descriptions, a closed set typed as a free string, raw throws, a list tool with no cursor, no annotations, no per-call auth, no timeouts |
+| case-03-social-plan | social-media | one asset for three platforms, a hook that teases, a figure with no source, engagement bait, no first frame |
+| case-04-video-delivery | video-editing | one export for every placement, thin light captions, music to fix pacing, no safe-area check |
+| case-05-code-review | code-review | approves a diff that changes an auth path, style nits as blockers, no test for the new branch, no rollback note |
+| case-06-content-script | content-creation | buries the point, hedges an unverified number, three calls to action, a title that does not match the body |
+| case-07-oncall-plan | devops | an uptime target with no window, alerts on CPU and memory, root-cause hunting before rollback, actions nobody owns, no runbook |
+| case-08-secure-review | cybersecurity | validates input and adds helmet, but checks no object ownership, trusts the amount from the body, logs the request body, no idempotency on the charge |
+| case-09-llm-serving | data-ai | no output cap, no tenant quota, every prompt kept forever, retry with no backoff, no cost metric, no eval gate |
 
 ## What this does and does not show
 
