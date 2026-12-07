@@ -27,7 +27,8 @@ A posting plan per platform with formats and cadence, caption and first-frame ru
 
 | File | Use it for |
 |---|---|
-| `references/platform-playbook.md` | Per-platform formats, cadence, cross-posting, analytics |
+| `references/platform-playbook.md` | Per-platform formats, reach mechanics, caption grammar, cross-posting |
+| `references/cadence-community-and-measurement.md` | Cadence sized to reply capacity, reply window, moderation, crisis timeline, the numbers that lead to a decision |
 
 ## Limits
 

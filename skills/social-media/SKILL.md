@@ -25,6 +25,17 @@ An account is a promise about what a follower will get. Every post either keeps 
 5. **Batch production, post on a schedule, reply daily.** Replies are the part most accounts skip and the part that builds the audience.
 6. **Measure per format, not per post.** One viral post teaches nothing; a format that works three times is a system.
 
+## Wrong defaults, and when they are right
+
+| Default | Why it is wrong | When it is right |
+|---|---|---|
+| Post daily | Reach rises while trust falls, and replies go unanswered | Replies are staffed and two formats are proven |
+| Delete criticism | It returns as a screenshot with a story attached | Spam, abuse or illegal content |
+| Chase trending audio | Borrowed attention for a promise the account does not keep | The trend fits the account's promise and the format |
+| Reply to every question with a link | Reads as deflection and suppresses reach | The question is purchase intent and the link is the answer |
+| Report impressions and likes | Neither is the account's goal | Never as the only number |
+| One caption for five platforms | Looks duplicated, and each platform has its own grammar | A legal announcement, with crop and caption still adjusted |
+
 ## Rules
 
 - **No engagement bait, no fake urgency, no misleading crops.** They work once and cost the account's credibility.
@@ -59,3 +70,8 @@ Posting more than you can reply to is the most common way to stall an account.
 - Each platform has its own crop, caption and first frame, not a resized copy.
 - A reply window blocked in the day, and a named person responsible.
 - A monthly read of the numbers that matter for the account's goal, with one decision taken from it.
+
+## References
+
+- `references/platform-playbook.md`: how each platform's formats, reach mechanics, caption grammar and cross-posting rules differ, and what to check before posting.
+- `references/cadence-community-and-measurement.md`: a cadence sized to reply capacity, the reply window, moderation and crisis response with a timeline, cross-posting without looking duplicated, the numbers that lead to a decision, and how to run a one-variable experiment.
