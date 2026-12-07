@@ -26,7 +26,18 @@ Scope: protect systems you own or are explicitly authorized to assess. Do not as
 5. **Automate:** add the pipeline checks listed in the playbook (secrets, SAST, dependency, container, IaC, DAST).
 6. **Prepare to respond:** `references/incident-response-and-ai-security.md` for the runbook, cloud and container hardening, and agent security.
 
-## Prioritization
+## Wrong defaults, and when they are right
+
+| Default | Why it is wrong | When it is right |
+|---|---|---|
+| Sanitize the input instead of removing the sink | Every new caller has to remember | A legacy sink you cannot remove yet, with a test per caller |
+| WAF rule as the fix | Blocks a pattern, not the vulnerability | Buying time while the code fix ships |
+| Rotate the key and move on | A leaked key was already used | The leak is confirmed unused, and you checked the logs |
+| CVSS score decides priority | Reachability and exposure decide risk | Communicating severity to people who need one number |
+| Deny-list of bad inputs | Always incomplete | A second layer behind an allowlist |
+| "We are too small to be a target" | Automated scanning does not check size | Never |
+
+## Prioritization## Prioritization
 
 Rank findings by exploitability times impact times exposure. A reachable, unauthenticated flaw on sensitive data beats a theoretical flaw behind admin login. Use CVSS for communication, add EPSS and CISA KEV to decide what to fix first.
 
