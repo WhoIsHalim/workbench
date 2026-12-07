@@ -27,6 +27,8 @@ The output is a table of which checks fire on which answer, written to `results/
 | case-07-oncall-plan | devops | an uptime target with no window, alerts on CPU and memory, root-cause hunting before rollback, actions nobody owns, no runbook |
 | case-08-secure-review | cybersecurity | validates input and adds helmet, but checks no object ownership, trusts the amount from the body, logs the request body, no idempotency on the charge |
 | case-09-llm-serving | data-ai | no output cap, no tenant quota, every prompt kept forever, retry with no backoff, no cost metric, no eval gate |
+| case-10-web-design | web-design | endorses a desktop hamburger, entrance motion on every section, a display font for body copy, dark mode by inversion, an autoplaying carousel, no contrast or Core Web Vitals budget |
+| case-11-mobile-release | mobile | ships to 100% on day one, asks for permissions at first launch, pushes every fix over the air with no runtime pinning, reads the store reviews for crashes, ships an API key |
 
 ## What this does and does not show
 
