@@ -17,6 +17,16 @@ The current OWASP Top 10 release is the 2025 edition (owasp.org/Top10/2025). Cat
 
 Verify the category names against the live OWASP page before citing them, since editions change.
 
+## When the list misleads you
+
+The wrong default is to treat the Top 10 as a checklist to work through in order, or as a coverage map of your own system. It is neither: it ranks the classes of failure that keep appearing in real breaches, weighted toward what is observable and testable at scale.
+
+- **A01 to A05 cover most of what actually happens.** A team that spends a quarter on A08 and A10 while object-level authorization is unchecked has polished the wrong thing.
+- **It is not exhaustive.** Platform configuration you inherit, third-party SaaS you integrate, your own business logic (coupon stacking, refund abuse, seat limits), and the humans who can be persuaded are all underweighted or absent.
+- **Editions change.** Category names and membership move between releases, so an audit should state the edition it was measured against. A finding that cites a category from a different edition cannot be compared.
+- **Use it for communication and prioritisation, ASVS for coverage.** The Top 10 tells you what to fix first and gives you words a non-specialist recognises; ASVS gives you the requirements list to verify against.
+- **The fix pattern column is a direction, not a design.** "Parameterized queries" does not tell you how to handle the dynamic sort column that a parameter cannot bind, which is the case that ships the bug.
+
 ## Companion lists
 - OWASP API Security Top 10 (2023): object-level authorization (BOLA), broken authentication, object property level authorization, unrestricted resource consumption, function-level authorization, sensitive business flows, SSRF, misconfiguration, improper inventory, unsafe consumption of APIs.
 - OWASP Top 10 for LLM Applications: prompt injection, sensitive information disclosure, supply chain, data and model poisoning, improper output handling, excessive agency, system prompt leakage, vector and embedding weaknesses, misinformation, unbounded consumption.
