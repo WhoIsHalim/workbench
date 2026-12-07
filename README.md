@@ -14,6 +14,8 @@ The skills are written from scratch. Each one combines what several public sourc
 | An MCP server over an orders API (backend) | 10 of 10 checks fire | 0 of 10 |
 | A week of posts for one account (social-media) | 4 of 7 checks fire | 0 of 7 |
 | One edit delivered to three placements (video-editing) | 7 of 7 checks fire | 0 of 7 |
+| A 40-line diff adding invoice routes (code-review) | 7 of 7 checks fire | 0 of 7 |
+| A 30-second script about a support metric (content-creation) | 4 of 6 checks fire | 0 of 6 |
 
 ```bash
 python3 benchmarks/before-after/run.py
@@ -51,7 +53,7 @@ Every skill ships runnable code in [`examples/`](examples) so the guidance can b
 | [content-creation](examples/content-creation) | `python3 script_timing.py script.txt` |
 | [devops](examples/devops) | `docker build -t api:test .` and `kubectl apply --dry-run=server -f deployment.yaml` |
 | [data-ai](examples/data-ai) | `python3 rag_eval.py corpus.json --k 3` |
-| [mobile](examples/mobile) | `npx tsc --noEmit --strict --jsx react-jsx FeedList.tsx syncQueue.ts` |
+| [mobile](examples/mobile) | `npx --yes -p typescript@5 tsc --noEmit --strict --jsx react-jsx FeedList.tsx syncQueue.ts` |
 | [video-editing](examples/video-editing) | `./deliver.sh master.mp4 captions.srt out/` |
 | [social-media](examples/social-media) | `python3 validate_plan.py plan.json` |
 
