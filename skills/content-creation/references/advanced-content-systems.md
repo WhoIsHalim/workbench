@@ -1,79 +1,116 @@
 # Advanced content systems
 
-## 1. Retention-driven scripting for short video
-Treat every second as a decision the viewer makes to stay or leave.
+Retention scripting, sourcing, voice, platform mechanics, measurement, series and production. The goal is a system that produces a piece you can defend, on a schedule you can keep.
 
-Structure (20 to 40 s):
-| Beat | Time | Job | Technique |
-|---|---|---|---|
-| Hook | 0 to 2 s | Stop the scroll | Lead with the most specific, surprising fact or the viewer's own question. Visual change in the first frame |
-| Context | 2 to 6 s | Make it matter | One sentence: who, what, why now |
-| Build | 6 to 25 s | Deliver in beats | One new fact or visual every 2 to 4 seconds (pattern interrupt: cut, zoom, text change) |
-| Payoff | last 5 s | Resolve the hook | Answer, then one action |
+## Contents
 
-Rules:
-- The hook must be true to the content. Misleading hooks raise early views and destroy retention and trust.
-- Cut every word that does not move the story. Read it aloud at 2 to 3 words per second.
-- Write visuals with the script: each line has a matching image, clip, or text card. Never put a name over someone else's face.
-- On-screen text: 3 to 7 words per card, high contrast, inside platform-safe margins.
-- End on a loop-friendly line or a card so replays feel natural.
-- Test two hooks for the same story and keep the one with better 3-second hold.
+1. Retention scripting
+2. Sourcing and the fact log
+3. Voice and register
+4. Platform mechanics that survive changes
+5. Measurement loop
+6. Series and repurposing
+7. Production checklist
+8. Articles and newsletters
+9. The wrong defaults, in one table
 
-## 2. Research and sourcing workflow
-1. Collect at least two independent sources, prefer the primary one (official statement, filing, press release, the person's own account).
-2. Record for every fact: claim, source, date and time, and how it was verified.
-3. Resolve conflicts by going to the primary source. If unresolved, publish only the confirmed part or hold.
-4. Numbers: copy exactly, state units and period, never round to something misleading.
-5. Quotes: verbatim, attributed, in context. Never invent or paraphrase inside quotation marks.
-6. Dates and names: spell-check names against official sources, and re-check anything about living people or health, legal, or financial matters.
-7. Images: check source, license, and that the person shown is the person named. Reverse image search to catch reused or mislabeled photos.
-8. Keep a corrections policy: fix visibly, say what changed.
+## 1. Retention scripting
 
-## 3. Editorial voice and audience
-- Write a voice sheet: reading level, dialect, formality, words to use and avoid, sample lines. Re-read it before drafting.
-- Egyptian Arabic copy: write the way people say it (colloquial), keep modern standard Arabic for names, titles, and quoted statements, spell numbers the way they are spoken in voiceover, and put the key information in the first line of the caption. Check that diacritics and punctuation do not break line direction (use proper Arabic punctuation, keep Latin brand names and hashtags in their own runs).
-- Tone matches the topic: no jokes on deaths, disasters, or legal accusations. State allegations as allegations.
-- Avoid clickbait formulas that overpromise. Specific beats vague: names, numbers, places.
+| Beat | Share of a 30 s piece | Job |
+|---|---|---|
+| Hook | 0-3 s | One specific promise the viewer can test against the next 20 seconds |
+| Context | 3-8 s | The minimum needed for the promise to make sense |
+| Payoff | 8-25 s | The thing promised, in steps with a change per step |
+| Close | 25-30 s | One line: a question, an instruction, or a reason to rewatch |
 
-## 4. Platform mechanics (check each platform's current guidance)
-- Captions front-load the key line because feeds truncate. Hashtags: a few relevant ones, placed last.
-- Always burn in or upload subtitles. Many viewers watch muted.
-- Cover or thumbnail: readable at small size, matches the content.
-- Aspect ratios: 9:16 for stories and reels, 1:1 or 4:5 for feed posts. Keep key content inside safe zones away from UI overlays.
-- Post timing: use your analytics (audience active hours) and keep a steady cadence.
-- Disclose paid partnerships and AI-generated or synthetic media as each platform requires.
-- Platform terms and copyright: use licensed or original media, and credit sources where required.
+- Write the payoff first, then the hook, then the context. A hook written first is usually a promise the piece cannot keep.
+- One idea per piece. If the draft has two, it is two pieces and the second one is next week's.
+- Read it aloud. Every sentence you stumble on is a sentence the viewer drops at.
+- Numbers are the slow parts: a line with three figures takes longer than its word count suggests.
+
+The wrong default: front-loading context because "the audience needs to understand". They need the promise first; context is the price you charge after they decide to stay.
+
+## 2. Sourcing and the fact log
+
+Keep a fact log per piece: claim, source, when it was published, when you read it, and whether you read the primary source or a report of it.
+
+| Claim type | What counts as a source |
+|---|---|
+| A number | The primary dataset or the body that published it, with the date |
+| A quote | The recording or transcript, not a compilation |
+| A policy or price | The current page, with the date read |
+| A trend | Two independent sources that do not share an origin |
+
+- Anything you could not verify is cut, or said as "unverified" in the copy. Never silently soften a number to make it publishable.
+- A single secondary source is orientation, not evidence. Say so.
+- Record the search trail for claims you could not confirm. It is the difference between "I looked" and "I assumed".
+
+The wrong default: citing the aggregator because it is the page you found first. It is often a rewrite of a press release, and the number drifts at each hop.
+
+## 3. Voice and register
+
+- Capture voice from real samples, not adjectives. Ten messages the person actually wrote beat any description of tone.
+- Register is per format: spoken narration tolerates colloquial; a landing page does not; a legal-adjacent claim tolerates neither.
+- Keep a list of words the person would never use. It is faster than a style guide and more accurate.
+- Read the draft as the person, out loud. Anything you would not say in a meeting is a line to cut.
+
+The wrong default: "professional but friendly" as a voice brief. It describes every brand and therefore none.
+
+## 4. Platform mechanics that survive changes
+
+- The first frame and the first line compete for the same two seconds; write them together.
+- Native upload beats a link on every platform that ranks video.
+- Text on screen inside the safe area, or the platform's UI crops it.
+- Posting cadence matters less than replying; the reply is the part the algorithm and the audience both read.
+- Never plan around a specific character limit without checking it the week you publish.
 
 ## 5. Measurement loop
-| Metric | Meaning | Action |
+
+| Question | Metric | Decision it triggers |
 |---|---|---|
-| 3-second hold | Hook strength | Rewrite the first line and first frame |
-| Average watch time and completion | Pacing and payoff | Cut slack, tighten beats |
-| Shares and saves | Value and identity fit | Make more of that angle |
-| Follows per view | Channel promise fit | Align series and branding |
-| Comments | Questions and confusion | Add context, plan follow-ups |
-Review weekly. Keep a log of ideas published (title, date, source, result) to avoid repeats and to see patterns. Retire formats that decline for three weeks.
+| Did the hook work | 3-second hold rate | Rewrite the hook, keep the body |
+| Did the piece deliver | Completion or average watch | Cut the middle or move the payoff earlier |
+| Is it worth sharing | Saves and shares per reach | Repeat the format, not the topic |
+| Does it build the account | Follows per post | Change the promise, or the format mix |
+| Did it send anyone | Clicks to the destination | Fix the destination, or stop using it |
+
+Review weekly on formats, monthly on the account. One change per cycle, or you learn nothing about which change worked.
 
 ## 6. Series and repurposing
-- Build recurring formats (weekly roundup, explainer, behind the story) with a fixed template, so production speeds up.
-- One researched story: short video, story frames, carousel, caption thread, newsletter item. Rewrite for each format.
-- Evergreen versus news: label them, schedule evergreen to fill gaps, and refresh facts before reposting.
+
+- A series is a format plus a promise plus a cadence: "one teardown every Tuesday". It compounds in a way single posts do not.
+- Repurpose by re-answering the question in a new format, not by cutting the long piece into pieces. A fragment reads as a fragment.
+- One long piece should produce: the long piece, three short answers to three questions inside it, one carousel, one newsletter section, and one pinned reply.
+- Keep the canonical version and link to it where the platform allows.
+
+The wrong default: chopping a 10-minute video into five equal clips. Each clip needs its own hook and its own payoff, or it is five fragments nobody finishes.
 
 ## 7. Production checklist
-- Script read aloud, timed.
-- Facts and names verified, sources logged.
-- Visuals licensed and correctly matched to subjects.
-- Subtitles checked against audio, spelling checked.
-- Audio levels consistent, music licensed and quiet under voice.
-- Text inside safe margins, readable on a phone at arm's length.
-- Caption, hashtags, and links final. Approval from the account owner before publishing.
 
-## 8. Accessibility and inclusivity
-Captions and transcripts, alt text on images, avoid relying on color or sound alone, avoid stereotypes, describe people with respect, and avoid flashing visuals.
+- Fact log complete, every number sourced, every quote verbatim.
+- Hook tested by reading it to someone who does not know the topic.
+- Captions accurate for names, numbers and dialect.
+- Visuals licensed, credited, and not someone else's face under your text.
+- Disclosure for sponsorship and synthetic media, in the place the platform requires.
+- Owner approval before publishing, with the exact copy they approved.
+- Scheduled, then checked after publishing: thumbnail, first frame, caption truncation, link.
 
-## 9. Written content (articles and newsletters)
-- Headline states the benefit or news with the key term near the front. Match the promise.
-- Lead with the point, then evidence, then detail (inverted pyramid for news, problem-solution for guides).
-- Subheads every 150 to 250 words, short paragraphs, lists for parallel items, one idea per paragraph.
-- Link to primary sources. Show the date and update notes.
-- SEO: one main topic per page, a clear title tag and description, descriptive headings, internal links, original information gain over existing results.
+## 8. Articles and newsletters
+
+- The headline is a promise; the first paragraph must start paying it.
+- One argument per piece, with the counter-argument stated and answered. A piece that ignores the obvious objection reads as advocacy.
+- Subheads are the skim path: a reader who only reads them should still get the argument.
+- Newsletter: one idea, one link, one ask. The ask goes at the end, never woven through.
+- Length is set by the argument, not by a target. If it needs 400 words, 1,200 words is padding.
+
+## 9. The wrong defaults, in one table
+
+| Default | Why it is wrong | When it is right |
+|---|---|---|
+| Hook first, payoff later | The hook becomes a promise the piece cannot keep | A piece already written, where the hook summarizes a real payoff |
+| Context before the promise | Charges the viewer before they decided to stay | A specialist audience that came for the context |
+| Cite the aggregator | Numbers drift at each hop | Never for a number; sometimes for orientation, labelled |
+| "Professional but friendly" voice brief | Describes every brand, so none | Never |
+| Chop the long piece into clips | Fragments read as fragments | Each clip re-answered with its own hook and payoff |
+| Chasing a platform limit | Limits change without notice | Never; check the week you publish |
+| More than one change per cycle | You cannot attribute the result | Never |
