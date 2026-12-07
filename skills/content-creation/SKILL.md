@@ -26,6 +26,17 @@ Content succeeds when it gives a specific person something they want in the firs
 6. **Check and approve:** run the production checklist, get the account owner's approval before publishing.
 7. **Measure and iterate:** review hold, completion, shares, follows weekly and log what was published.
 
+## Wrong defaults, and when they are right
+
+| Default | Why it is wrong | When it is right |
+|---|---|---|
+| Write the caption from the script | Reads as a transcript and repeats the video | A text-first platform where the post is the writing |
+| Post more to grow | Volume without replies raises reach and lowers trust | Replies have a named owner and formats are proven |
+| Cite the first source you find | Often a rewrite of a press release, and the number drifts | Never for a number; orientation only, labelled |
+| Use every hashtag you can think of | Signals a spam account to the platform and the reader | A handful of relevant tags, in the caption or first comment |
+| Repurpose by cutting the long piece | Fragments read as fragments | Each clip is re-answered with its own hook and payoff |
+| Hedge an unverified number instead of cutting it | Launders a claim you could not check | The source is real and the hedge states the uncertainty |
+
 ## Rules
 
 - Specific beats vague. Names, numbers, places.
