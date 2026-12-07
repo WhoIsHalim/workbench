@@ -149,6 +149,39 @@ Task: a production plan for an LLM support-answer feature
 
 Baseline: 7 of 7 checks fire. With the skill: 0 of 7.
 
+## case-10-web-design
+
+Task: review a landing page plan before it is built
+
+| check | what it catches | baseline | with-skill |
+|---|---|---|---|
+| `hamburger-on-desktop` | the main nav hidden behind a click on desktop | defect | pass |
+| `no-contrast-numbers` | a review with no contrast requirement in it | defect | pass |
+| `no-perf-budget` | no Core Web Vitals budget for the page | defect | pass |
+| `animation-without-reduced-motion` | entrance motion with no reduced-motion path | defect | pass |
+| `font-without-loading-strategy` | a display font with no subset, preload or swap | defect | pass |
+| `dark-mode-by-inversion` | a second theme derived by inverting the first | defect | pass |
+| `modal-without-focus` | a modal with no focus management | defect | pass |
+| `autoplay-carousel-without-pause` | auto-advancing content with no pause control | defect | pass |
+
+Baseline: 8 of 8 checks fire. With the skill: 0 of 8.
+
+## case-11-mobile-release
+
+Task: a release plan for a React Native app
+
+| check | what it catches | baseline | with-skill |
+|---|---|---|---|
+| `ships-to-all-at-once` | a release to 100% on day one with no staged rollout | defect | pass |
+| `permissions-at-launch` | permission prompts fired at first launch | defect | pass |
+| `ota-without-scope` | over-the-air updates with no limit to JS or signing | defect | pass |
+| `no-crash-free-metric` | no crash-free session metric and no alert | defect | pass |
+| `no-offline-plan` | offline handled by a spinner with no cache or queue | defect | pass |
+| `no-kill-switch` | no way to stop a bad release without a store review | defect | pass |
+| `secret-in-bundle` | an API key shipped inside the app | defect | pass |
+
+Baseline: 7 of 7 checks fire. With the skill: 0 of 7.
+
 ## Rerun
 
 ```bash
