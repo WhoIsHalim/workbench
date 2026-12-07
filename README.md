@@ -6,7 +6,7 @@ The skills are written from scratch. Each one combines what several public sourc
 
 ## Proof, not a claim
 
-[`benchmarks/before-after`](benchmarks/before-after) answers two benign tasks twice: once from the common defaults, once under the skill. Each check encodes a rule the skill states, and the same command gates CI.
+[`benchmarks/before-after`](benchmarks/before-after) answers nine benign tasks twice: once from the common defaults, once under the skill. Each check encodes a rule the skill states, and the same command gates CI.
 
 | Case | Baseline | With the skill |
 |---|---|---|
@@ -16,12 +16,34 @@ The skills are written from scratch. Each one combines what several public sourc
 | One edit delivered to three placements (video-editing) | 7 of 7 checks fire | 0 of 7 |
 | A 40-line diff adding invoice routes (code-review) | 7 of 7 checks fire | 0 of 7 |
 | A 30-second script about a support metric (content-creation) | 4 of 6 checks fire | 0 of 6 |
+| An on-call and incident plan for a payments API (devops) | 7 of 7 checks fire | 0 of 7 |
+| A security review of a checkout route (cybersecurity) | 6 of 7 checks fire | 0 of 7 |
+| A production plan for an LLM support feature (data-ai) | 7 of 7 checks fire | 0 of 7 |
 
 ```bash
 python3 benchmarks/before-after/run.py
 ```
 
 Both answers were written by the author, not two model runs: it measures the defects the guidance prevents, and you can drop your own model's output into either folder and rerun.
+
+## Install
+
+In Claude Code, one line (2.1.275 or later):
+
+```bash
+/plugin install workbench --marketplace WhoIsHalim/workbench
+```
+
+Or the two-step form, which works on older builds:
+
+```bash
+/plugin marketplace add WhoIsHalim/workbench
+/plugin install workbench@workbench
+```
+
+Both were run against this repository with Claude Code 2.1.337: the marketplace resolved from GitHub, the plugin installed and enabled, and `claude plugin details` lists all eleven skills at about 1,500 always-on tokens. `claude plugin validate . --strict` passes with nothing to report. Nothing here is listed in a public marketplace directory; the install reads this repository directly.
+
+For other agents, point the agent at one skill folder rather than at the whole repo: eleven descriptions in context is noise. [INSTALL.md](INSTALL.md) has the entry point for Codex CLI, Cursor, Gemini CLI and anything else.
 
 ## Skills
 

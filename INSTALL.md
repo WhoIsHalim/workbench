@@ -23,7 +23,14 @@ Or copy the skill folder you need into your skills directory:
 cp -r skills/backend ~/.claude/skills/
 ```
 
-Verified here: the layout and the manifest fields match the published plugin reference (read 2026-12-05). Not verified here: an actual `claude plugin validate` run and a marketplace listing, because neither was executed from this repo.
+Verified on 2026-12-07 with Claude Code 2.1.337, against this repository:
+
+- `claude plugin marketplace add WhoIsHalim/workbench` resolved the repo from GitHub and registered the marketplace.
+- `claude plugin install workbench@workbench` installed and enabled the plugin, and `claude plugin details` lists eleven skills, with about 1,500 always-on tokens.
+- The single-line form `claude plugin install workbench --marketplace WhoIsHalim/workbench` installed it as well.
+- `claude plugin validate . --strict` passes with nothing to report. Two earlier warnings (no marketplace description, no plugin icon) were fixed rather than tolerated.
+
+Not verified: a listing in a public marketplace directory. This repo is not submitted to one, so the commands above read the GitHub repository directly.
 
 ## Other agents
 
