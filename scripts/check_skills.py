@@ -9,6 +9,7 @@ Per skill (skills/<name>/SKILL.md):
  5. every local markdown link resolves
  6. reference files over TOC_MIN_LINES lines have a "## Contents" list
  7. depends_on points at skills that exist, and the skill card README.md has all required sections
+ 7b. the wrong-defaults section is the first section after Workflow, in every skill
 Repo-wide:
  8. no long paragraph is repeated in two different skills
  9. every file with a month-year claim is registered in CLAIMS.md
@@ -25,6 +26,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SKILLS = ROOT / "skills"
 REQUIRED = ["name", "description", "license", "version", "last_verified", "depends_on"]
 MAX_SKILL_LINES = 500
+WRONG_DEFAULTS = "Wrong defaults, and when they are right"
 TOC_MIN_LINES = 200
 PARAGRAPH_MIN_WORDS = 25
 CARD_SECTIONS = [
@@ -144,6 +146,15 @@ for skill in skills:
             fail(f"{skill.name}: references/{ref.name} is {ref_text.count(chr(10))} lines with no '## Contents'")
         if MONTH_YEAR.search(ref_text):
             dated_files.setdefault(f"skills/{skill.name}/references/{ref.name}", []).append(ref.name)
+
+    headings = re.findall(r"(?m)^## (.+)$", body)
+    if "Workflow" not in headings:
+        fail(f"{skill.name}: SKILL.md has no '## Workflow' section")
+    else:
+        i = headings.index("Workflow")
+        after = headings[i + 1] if i + 1 < len(headings) else "nothing"
+        if after != WRONG_DEFAULTS:
+            fail(f"{skill.name}: first section after Workflow is '{after}', not the wrong-defaults table")
 
     for md in [skill_md, *refs]:
         for link in re.findall(r"\]\(([^)#\s]+)\)", md.read_text(encoding="utf-8")):
