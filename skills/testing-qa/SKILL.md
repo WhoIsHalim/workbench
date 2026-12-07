@@ -51,7 +51,18 @@ Both print `--help` and use the standard library, so they run before anything is
 | Performance concern | Define the SLO, load test realistic traffic, profile the bottleneck |
 | Migration | Run up and down on realistic data, check locks and query plans |
 
-## Never
+## Wrong defaults, and when they are right
+
+| Default | Why it is wrong | When it is right |
+|---|---|---|
+| Chase a coverage number | Coverage measures execution, not assertions | A floor on changed lines as a signal, never a gate |
+| End-to-end test for everything | Slow, flaky, and it hides which layer broke | A handful of critical journeys |
+| Retry the flaky test | Hides the race the user will hit | A quarantine with an owner and a deadline |
+| Mock the database in a query test | Proves the mock works, not the query | A unit test of pure logic with no query |
+| `waitForTimeout` to fix timing | Sleeps past the bug and slows the suite | Never; wait for a condition |
+| One giant fixture shared by tests | One test's change breaks another | A read-only fixture the tests never mutate |
+
+## Never## Never
 
 - Sleep to synchronize. Wait for a condition.
 - Mock the unit under test, or the database in tests that claim to verify queries.
