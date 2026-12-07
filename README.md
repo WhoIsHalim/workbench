@@ -6,7 +6,7 @@ The skills are written from scratch. Each one combines what several public sourc
 
 ## Proof, not a claim
 
-[`benchmarks/before-after`](benchmarks/before-after) answers nine benign tasks twice: once from the common defaults, once under the skill. Each check encodes a rule the skill states, and the same command gates CI.
+[`benchmarks/before-after`](benchmarks/before-after) answers eleven benign tasks twice, one per skill: once from the common defaults, once under the skill. Each check encodes a rule the skill states, and the same command gates CI.
 
 | Case | Baseline | With the skill |
 |---|---|---|
@@ -19,6 +19,8 @@ The skills are written from scratch. Each one combines what several public sourc
 | An on-call and incident plan for a payments API (devops) | 7 of 7 checks fire | 0 of 7 |
 | A security review of a checkout route (cybersecurity) | 6 of 7 checks fire | 0 of 7 |
 | A production plan for an LLM support feature (data-ai) | 7 of 7 checks fire | 0 of 7 |
+| A landing page plan to review (web-design) | 8 of 8 checks fire | 0 of 8 |
+| A release plan for a React Native app (mobile) | 7 of 7 checks fire | 0 of 7 |
 
 ```bash
 python3 benchmarks/before-after/run.py
