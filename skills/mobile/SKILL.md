@@ -25,6 +25,17 @@ Mobile is a constrained runtime with an approval gate in front of every release.
 5. **Instrument before release:** crash-free sessions, startup time, slow frames, network failure rate, and a way to kill a bad release (staged rollout, feature flag, or server-side switch).
 6. **Ship small and watch** (`references/release-and-quality.md`): staged rollout, crash alerts, rollback plan.
 
+## Wrong defaults, and when they are right
+
+| Default | Why it is wrong | When it is right |
+|---|---|---|
+| Cross-platform for everything | Every native API you need becomes a bridge or a rewrite | Mostly CRUD, one team, both platforms, no deep OS integration |
+| `ScrollView` for a long list | Renders every row, so 50 items stutter | Under about 10 static rows, or a form |
+| Fetch on mount, no cache | Every screen re-fetches on navigation and the app feels slow | A screen that must always show live data and has one instance |
+| Optimistic write, then reconcile later | A failed sync leaves the user looking at data that never saved | You surface the pending state and reconcile explicitly |
+| Ask for permissions at launch | Users deny on principle before they see the value | A permission the app cannot function without, explained first |
+| Ship to 100% on release day | You cannot stop a bad build, and crashes arrive all at once | A staged rollout is impossible on the platform, which is rare |
+
 ## Stack decision
 
 | Situation | Choose | Why |
@@ -46,18 +57,7 @@ Defaults that hold: Expo for React Native unless a native module forces bare; He
 - **Permissions are a UX flow.** Ask at the moment of need, explain first, and handle the permanent denial with a link to settings.
 - **Never block the first frame.** Defer analytics, fonts and remote config until after the first screen is interactive.
 
-## Wrong defaults, and when they are right
-
-| Default | Why it is wrong | When it is right |
-|---|---|---|
-| Cross-platform for everything | Every native API you need becomes a bridge or a rewrite | Mostly CRUD, one team, both platforms, no deep OS integration |
-| `ScrollView` for a long list | Renders every row, so 50 items stutter | Under about 10 static rows, or a form |
-| Fetch on mount, no cache | Every screen re-fetches on navigation and the app feels slow | A screen that must always show live data and has one instance |
-| Optimistic write, then reconcile later | A failed sync leaves the user looking at data that never saved | You surface the pending state and reconcile explicitly |
-| Ask for permissions at launch | Users deny on principle before they see the value | A permission the app cannot function without, explained first |
-| Ship to 100% on release day | You cannot stop a bad build, and crashes arrive all at once | A staged rollout is impossible on the platform, which is rare |
-
-## Anti-patterns to flag in review## Anti-patterns to flag in review
+## Anti-patterns to flag in review
 
 - A release that cannot be turned off server-side or rolled back.
 - Deep links, push payloads or OTA updates that are untested on a device that has the app already installed.
