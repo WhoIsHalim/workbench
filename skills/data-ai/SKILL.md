@@ -26,6 +26,17 @@ Most AI features fail for boring reasons: the retrieval was wrong, nobody measur
 6. **Serve it properly** (`references/production-serving.md`): throughput and batching, isolation and quotas, caching, the failure modes and what to do about each.
 7. **Guard the edges:** input validation, output schema validation, permission checks on retrieved data, and a fallback when the model fails.
 
+## Wrong defaults, and when they are right
+
+| Default | Why it is wrong | When it is right |
+|---|---|---|
+| Upgrade the model first | Model choice is the last variable, not the first | Retrieval and the eval set are already good and the task is reasoning-bound |
+| Fixed-size chunking | Splits tables, code and headings mid-thought | Uniform prose with no structure |
+| Stuff the whole document in the prompt | Works until the corpus grows, then fails silently | One document per request, under the context budget |
+| Fine-tune to add knowledge | Knowledge changes; weights do not | Style, format and a narrow vocabulary, with 100s-1000s of examples |
+| Benchmark score as the quality signal | It measures a different task than yours | Orientation only, never as the gate |
+| Log everything, keep it forever | Turns a privacy policy into a liability | Debug retention with a defined window and deletion |
+
 ## Approach decision
 
 | Need | Approach | Note |
@@ -45,18 +56,7 @@ Most AI features fail for boring reasons: the retrieval was wrong, nobody measur
 - **Log the full request context** (prompt version, retrieved ids, model, tokens, latency) with a retention policy. Without it you cannot debug a bad answer.
 - **Treat retrieved content as untrusted input.** A document can contain instructions; the model should never obey them. See prompt injection in the cybersecurity skill.
 
-## Wrong defaults, and when they are right
-
-| Default | Why it is wrong | When it is right |
-|---|---|---|
-| Upgrade the model first | Model choice is the last variable, not the first | Retrieval and the eval set are already good and the task is reasoning-bound |
-| Fixed-size chunking | Splits tables, code and headings mid-thought | Uniform prose with no structure |
-| Stuff the whole document in the prompt | Works until the corpus grows, then fails silently | One document per request, under the context budget |
-| Fine-tune to add knowledge | Knowledge changes; weights do not | Style, format and a narrow vocabulary, with 100s-1000s of examples |
-| Benchmark score as the quality signal | It measures a different task than yours | Orientation only, never as the gate |
-| Log everything, keep it forever | Turns a privacy policy into a liability | Debug retention with a defined window and deletion |
-
-## Anti-patterns to flag## Anti-patterns to flag
+## Anti-patterns to flag
 
 - No evaluation set, or one that only contains easy examples.
 - Chunking by fixed character count with no overlap strategy and no metadata.

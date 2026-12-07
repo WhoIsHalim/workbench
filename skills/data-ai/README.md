@@ -29,7 +29,7 @@ An architecture decision with the reason (retrieval, prompting or fine-tuning), 
 |---|---|
 | `references/rag-and-retrieval.md` | Chunking, hybrid search, reranking, citation |
 | `references/llm-evaluation-and-cost.md` | Eval sets, rubrics, regression gates, token and cost math |
-| `references/production-serving.md` | Caching, streaming, fallbacks, guardrails, privacy |
+| `references/production-serving.md` | Serving path and cost arithmetic, caching, structured output, quotas, failure modes, prompt versioning, privacy |
 
 ## Limits
 
