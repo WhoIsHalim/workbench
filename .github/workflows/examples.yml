@@ -55,7 +55,7 @@ jobs:
         run: bash -n examples/video-editing/deliver.sh
 
       - name: Mobile examples type-check
-        run: npx --yes typescript@5 tsc --noEmit --strict --jsx react-jsx --target es2020 --moduleResolution bundler --module esnext examples/mobile/FeedList.tsx examples/mobile/syncQueue.ts examples/mobile/shims.d.ts
+        run: npx --yes -p typescript@5 tsc --noEmit --strict --jsx react-jsx --target es2020 --moduleResolution bundler --module esnext examples/mobile/FeedList.tsx examples/mobile/syncQueue.ts examples/mobile/shims.d.ts
 
       - name: Before/after checks show what the skill changed
         run: python3 benchmarks/before-after/run.py
