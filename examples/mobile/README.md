@@ -3,7 +3,7 @@
 Two files that hold the decisions people get wrong on the first version of a feed and a sync layer. They type-check with `tsc --strict` against a small shim, so you can read them without installing React Native.
 
 ```bash
-npx tsc --noEmit --strict --jsx react-jsx --target es2020 --moduleResolution bundler --module esnext FeedList.tsx syncQueue.ts shims.d.ts
+npx --yes -p typescript@5 tsc --noEmit --strict --jsx react-jsx --target es2020 --moduleResolution bundler --module esnext FeedList.tsx syncQueue.ts shims.d.ts
 ```
 
 | File | The failure it prevents |
